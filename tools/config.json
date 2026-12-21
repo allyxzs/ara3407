@@ -1,0 +1,33 @@
+{
+ "n": 3407,
+ "name": "Herbs Sowing Calendar",
+ "function": "turns a sowing day for herb pots into germination, harvest and succession dates",
+ "palette": "#4ade80",
+ "layout": "orbit",
+ "port": 34070,
+ "defaults": [
+  60.0,
+  10.0,
+  45.0,
+  14.0
+ ],
+ "result": [
+  70.0,
+  105.0,
+  74.0,
+  35.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V48 M60 66 #4ade8040 66 28 52 28 34 #4ade8046 36 58 48 60 66 M60 56 #4ade8080 56 92 42 92 24 #4ade8074 26 62 38 60 56\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
