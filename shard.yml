@@ -1,0 +1,10 @@
+name: ara3407
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Herbs Sowing Calendar — turns a sowing day for herb pots into germination, harvest and succession dates (ARA 3407, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3407:
+    main: src/main.cr
